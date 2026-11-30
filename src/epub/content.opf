@@ -88,8 +88,8 @@
 		<dc:contributor id="transcriber-1">Eric Eldred</dc:contributor>
 		<meta property="file-as" refines="#transcriber-1">Eldred, Eric</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-2">Earle Beach</dc:contributor>
-		<meta property="file-as" refines="#transcriber-2">Beach, Earle</meta>
+		<dc:contributor id="transcriber-2">Earl C. Beach</dc:contributor>
+		<meta property="file-as" refines="#transcriber-2">Beach, Earle C.</meta>
 		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-3">Jerry Fairbanks</dc:contributor>
 		<meta property="file-as" refines="#transcriber-3">Fairbanks, Jerry</meta>
